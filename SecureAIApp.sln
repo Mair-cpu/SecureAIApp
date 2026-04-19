@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 25.0.1706.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureAIApp", "SecureAIApp.csproj", "{817693F6-3B59-4C26-B12D-79C1648EBA62}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{817693F6-3B59-4C26-B12D-79C1648EBA62}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{817693F6-3B59-4C26-B12D-79C1648EBA62}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{817693F6-3B59-4C26-B12D-79C1648EBA62}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{817693F6-3B59-4C26-B12D-79C1648EBA62}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {81A28F0B-FEC7-4BE0-9062-DFF95B70BD88}
+	EndGlobalSection
+EndGlobal

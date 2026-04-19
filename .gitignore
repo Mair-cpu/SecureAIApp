@@ -1,0 +1,26 @@
+# .gitignore for SecureAIApp
+
+# Build outputs
+bin/
+obj/
+
+# User data
+Storage/notes.json
+
+# API keys and sensitive files
+ai_key.txt
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker (if not needed in repo)
+Dockerfile
+.dockerignore
