@@ -11,6 +11,12 @@ A comprehensive C# console application that provides secure note-taking, file en
 - **Reminder System**: Set and manage reminders with background scheduler alerts
 - **JSON Storage**: Persistent data storage using JSON files
 
+- ## 🎥 Demo Video
+
+[![Demo Video](https://img.youtube.com/vi/_fTfs_yP6TQ/0.jpg)](https://youtu.be/_fTfs_yP6TQ?feature=shared)
+
+> Click the thumbnail above to watch the full demo!
+
 ## Concepts and Technologies Used
 
 ### Core Technologies
